@@ -231,6 +231,20 @@
                 &copy; 2026 Nombre del alumno. Grado y grupo. Todos los derechos reservados.
             </div>
         </div>
+        <script>
+let visitas = localStorage.getItem("visitas");
+
+if(visitas == null){
+    visitas = 0;
+}
+
+visitas++;
+
+localStorage.setItem("visitas", visitas);
+
+document.write("Visitas: " + visitas);
+</script>
+
     </footer>
     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
 <script src="banner.js"></script>
